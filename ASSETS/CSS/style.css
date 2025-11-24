@@ -1,0 +1,9 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+ul li {
+    margin: 5px 0;
+    color: blue; /* Color de los elementos de la lista */
+}
